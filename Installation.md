@@ -59,3 +59,26 @@ Wed 24 Oct 2018 13:27:09 EDT Static assets built.
 ```
 
 If it fails to build, please follow [Manually Build](#) to manually build the system.
+
+## Basic Configuration
+
+You must have a basic configuration file before you can do anything else. The primary configuration file for I.A. is called `config.yml` and is located at the root of the repository.
+
+Modify this file so it look like the following (replace the fields of course):
+
+```yaml
+port: 3000 # Port you wish to run on
+host_root: http://localhost:3000 # Make sure you don't include / at the end
+redis:
+  host: localhost # Your redis host
+  port: 6379 # Your redis port
+mongo:
+  url: mongodb://localhost:27017/ia # Your MongoDB connection URL, make sure you have /dbname at the end
+app_secret: my_secret # Random string, used to encrypt sessions
+master_key: localmaster # Master API key, make sure it is long and hard to guess
+
+identity_providers:
+  - type: local # We define the IdP type as local
+    name: local_provider # We call it local_provider, name can only contain lowercase letters and underscores
+    display_name: Local Identity Provider # The display name on login page
+```
