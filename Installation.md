@@ -82,3 +82,28 @@ identity_providers:
     name: local_provider # We call it local_provider, name can only contain lowercase letters and underscores
     display_name: Local Identity Provider # The display name on login page
 ```
+
+You can now start the server, by running the following command:
+
+```shell
+$ node ./lib
+```
+
+If everything goes well, you should see `Configuration validated.`
+
+At this point, since it is your first run, the system will ask you to create an admin account, just follow the prompt and make sure you keep note of your admin password.
+
+You should see following output once the setup is complete.
+
+```
+========================================
+ ___      ________
+|\  \    |\   __  \
+\ \  \   \ \  \|\  \
+ \ \  \   \ \   __  \
+  \ \  \ __\ \  \ \  \ ___    Build 59
+   \ \__\\__\ \__\ \__\\__\   0.2
+    \|__\|__|\|__|\|__\|__|   Dandelion
+```
+
+You now have a fully working I.A. installation.
