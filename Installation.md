@@ -107,3 +107,5 @@ You should see following output once the setup is complete.
 ```
 
 You now have a fully working I.A. installation.
+
+You might wish to procced to [Validate Your Installation](Validate-Installation).
