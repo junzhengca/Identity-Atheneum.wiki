@@ -37,7 +37,7 @@ You can fix it by granting read access to `csca48.f18.tas` as well. However ther
 
 ### Permission Inheritance
 
-In I.A., subgroups inherit parent group's permission. If a groupA's name is a prefix of groupB's name, it is considered a parent group.
+In I.A., subgroups inherit parent group's permission. If groupA's name is a prefix of groupB's name, it is considered a parent group.
 
 For example: 
 * `csca48.f18` is a parent group of `csca48.f18.tas`
