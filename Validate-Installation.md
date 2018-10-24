@@ -4,7 +4,7 @@ To do this, first navigate to `<host_root>/login` (http://localhost:3000/login),
 
 ![](https://www.evernote.com/l/Aq1oKa_YAh9JiZiALKqgXeTHPPQzd6ZQHlwB/image.png)
 
-Choose your local identity provider, and login with your admin credentials.
+Choose your local identity provider and log in with your admin credentials.
 
 Upon successful login, you should see the following page:
 
