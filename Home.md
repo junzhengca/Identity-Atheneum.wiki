@@ -2,6 +2,7 @@
     * [Installation](Installation)
     * [Validate Installation](Validate-Installation)
 * Configuration
+    * [Install Within Subdirectory](Install-Within-Subdirectory)
     * [Configure SAML 2.0 (Shibboleth) IdP](Configure-SAML-2.0-(Shibboleth)-IdP)
 * Misc
     * [Troubleshoot](Troubleshoot)
