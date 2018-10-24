@@ -1,0 +1,1 @@
+This guide will walk you through I.A.'s installation process. After this guide, you should have an instance running with a simple local identity provider.
