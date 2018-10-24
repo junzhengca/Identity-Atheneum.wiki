@@ -45,6 +45,8 @@ Save the file and restart I.A., it should start without any errors.
 
 ## Register With Your IdP
 
+**IMPORTANT: Before registering with your IdP, you should make sure you have everything setup for production, which means you shouldn't have http://localhost:3000 as your host root, you should have a proper domain name.**
+
 Now the SP is configured, you have to register it with your IdP. I.A. can generate a metadata file for you so you can register easily.
 
 Simply goto `<host_root>/idps/<idp_name>/metadata` (http://localhost:3000/idps/utoronto_weblogin/metadata) to retrieve the XML file.
