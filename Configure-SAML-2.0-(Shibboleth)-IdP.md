@@ -31,7 +31,7 @@ identity_providers:
     name: utoronto_weblogin # Give IdP a unique name, can only contain lowercase letters and underscores
     display_name: UofT WebLogin # Display name on login page
     config:
-      callback_url: http://localhost:3000/idps/testshib/login # This MUST follow the format of <host_root>/idps/<idp_name>/login
+      callback_url: http://localhost:3000/idps/utoronto_weblogin/login # This MUST follow the format of <host_root>/idps/<idp_name>/login
       entry_point: https://idpz.utorauth.utoronto.ca/idp/profile/SAML2/Redirect/SSO # Login entry point for redirect type
       identifier_format: urn:oasis:names:tc:SAML:1.1:nameid-format:unspecified # Usually unspecified will work fine
       id_key: urn:oid:0.9.2342.19200300.100.1.1 # Once SAML IdP POST back with user profile, which field should I.A. use as username? Make sure this field actually exist
@@ -45,3 +45,12 @@ Save the file and restart I.A., it should start without any errors.
 
 ## Register With Your IdP
 
+Now the SP is configured, you have to register it with your IdP. I.A. can generate a metadata file for you so you can register easily.
+
+Simply goto `<host_root>/idps/<idp_name>/metadata` (http://localhost:3000/idps/utoronto_weblogin/metadata) to retrieve the XML file.
+
+It should give you something like the following, make sure it has X.509 certificate, if it doesn't, you configured something wrong.
+
+![](https://www.evernote.com/l/Aq044stt5fhAHLNIw7nhF7xJ4XHCyP_HnrsB/image.png)
+
+Simply submit this file to your IdP. Once it is registered, you should be able to login with the new IdP.
