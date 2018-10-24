@@ -1,0 +1,1 @@
+To add HTTPS you must use Apache/Nginx as a reverse proxy. And setup SSL within Apache/Nginx.
