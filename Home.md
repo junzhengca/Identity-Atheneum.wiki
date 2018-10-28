@@ -5,6 +5,7 @@
     * [HTTPS Support](HTTPS-Support)
     * [Install Within Subdirectory](Install-Within-Subdirectory)
     * [Configure SAML 2.0 (Shibboleth) IdP](Configure-SAML-2.0-(Shibboleth)-IdP)
+    * [Configuration Guide for University of Toronto](Configuration-Guide-for-University-of-Toronto)
 * Administration
     * [Structure Overview](Structure-Overview)
 * Misc
