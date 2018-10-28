@@ -10,3 +10,4 @@
     * [Structure Overview](Structure-Overview)
 * Misc
     * [Troubleshoot](Troubleshoot)
+    * [Reserved Routes](Reserved-Routes)
