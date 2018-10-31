@@ -70,7 +70,7 @@ Will return the detailed information about that token, alongside with the user.
 * Method: `GET`
 * Endpoint: `/api/courses`
 
-Will return a list of courses, alongside with list of tutorials.
+Will return a list of courses, alongside with list of tutorials. This endpoint will not fully populate `content` for the course, nor `content` for the tutorials.
 
 ```json
 [
