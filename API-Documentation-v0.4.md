@@ -13,6 +13,10 @@ Application registration request takes the following format
 
 To request a login, simply use the URL: `IA_ROOT/login?id=YOUR_APP_ID`. Once user is loggedin, they will be redirected back to your assertion endpoint with new token parameter.
 
+## Request Logout
+
+To logout, use the URL: `IA_ROOT/logout?callback=REDIRECT_URL`. Once user is logged out, they will be redirected to REDIRECT_URL.
+
 ## Authorization
 
 At this moment, we only support bearer authorization with application secret key. Application secret key can be obtained from developer or admin dashboard.
