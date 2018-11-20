@@ -1,3 +1,18 @@
+## Application Registration Request
+
+Application registration request takes the following format
+
+```json
+{
+    "name": "YOUR_APP_NAME",
+    "assertion_endpoint": "http[s]://YOUR_ENDPOINT"
+}
+```
+
+## Request Login
+
+To request a login, simply use the URL: `IA_ROOT/login?id=YOUR_APP_ID`. Once user is loggedin, they will be redirected back to your assertion endpoint with new token parameter.
+
 ## Authorization
 
 At this moment, we only support bearer authorization with application secret key. Application secret key can be obtained from developer or admin dashboard.
