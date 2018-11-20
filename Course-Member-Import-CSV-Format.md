@@ -1,5 +1,7 @@
 When importing course members, your CSV must be in the following format:
 
+[Sample CSV](https://drive.google.com/open?id=1Ga8OqPi7dlW5s4vytW2qoBC7wU8CxEwV)
+
 | idp      | username | role      | ne_behaviour     | password |
 |----------|----------|-----------|------------------|----------|
 | IDP_NAME | USERNAME | USER_ROLE | create or ignore | optional |
