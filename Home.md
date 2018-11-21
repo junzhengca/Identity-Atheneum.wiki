@@ -10,7 +10,7 @@
     * [Structure Overview](Structure-Overview)
     * [Course Member Import CSV Format](Course-Member-Import-CSV-Format)
 * Developers
-    * [API Documentation v0.4](API-Documentation-v0.4)
+    * [API Documentation](API-Documentation)
 * Misc
     * [Troubleshoot](Troubleshoot)
     * [Reserved Routes](Reserved-Routes)
